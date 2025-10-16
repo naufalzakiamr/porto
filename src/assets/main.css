@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global reset & styling tambahan */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; /* Hindari scroll horizontal */
+  background-color: #0f172a; /* Warna latar belakang global */
+  font-family: 'Inter', sans-serif; /* Font bawaan modern */
+  color: #f1f5f9; /* Warna teks netral terang */
+}
